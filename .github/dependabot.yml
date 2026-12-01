@@ -8,3 +8,4 @@ updates:
     directory: /
     multi-ecosystem-group: all
     patterns: ["*"]
+    labels: [dependencies]
